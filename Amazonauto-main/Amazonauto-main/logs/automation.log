@@ -1,0 +1,219 @@
+2026-06-04 13:26:04 [main] INFO  base.BaseTest - ====== Starting Automation Suite Setup ======
+2026-06-04 13:26:04 [main] INFO  utilities.ConfigReader - Loaded config.properties successfully
+2026-06-04 13:26:04 [main] INFO  utilities.ExcelReader - Input Excel file already exists at: C:\Users\SUBIKSHA\Downloads\Amazonauto-main\Amazonauto-main\Input.xlsx
+2026-06-04 13:26:04 [main] INFO  utilities.ExcelWriter - Deleted existing output file at: C:\Users\SUBIKSHA\Downloads\Amazonauto-main\Amazonauto-main\Output.xlsx
+2026-06-04 13:26:05 [main] INFO  utilities.ExcelWriter - Initialized fresh Output Excel file with headers at: C:\Users\SUBIKSHA\Downloads\Amazonauto-main\Amazonauto-main\Output.xlsx
+2026-06-04 13:26:05 [main] INFO  base.BaseTest - ====== Suite Setup Completed ======
+2026-06-04 13:26:05 [main] INFO  reports.ExtentReportManager - Extent Reports initialized at path: reports/ExtentReport.html
+2026-06-04 13:26:05 [main] INFO  base.BaseTest - Loading test keywords from input file: Input.xlsx
+2026-06-04 13:26:05 [main] INFO  utilities.ExcelReader - Input Excel file already exists at: C:\Users\SUBIKSHA\Downloads\Amazonauto-main\Amazonauto-main\Input.xlsx
+2026-06-04 13:26:05 [main] INFO  utilities.ExcelReader - Reading test data from Excel: Input.xlsx. Total rows (excluding header): 8
+2026-06-04 13:26:05 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:26:05 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:26:07 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:26:09 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:26:09 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:26:09 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: Smart Watch
+2026-06-04 13:26:09 [main] INFO  base.BaseTest - Executing Test Case ID: 1 for Keyword: 'Smart Watch'
+2026-06-04 13:26:12 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:26:12 [main] INFO  pages.HomePage - Entered keyword: 'Smart Watch' in search box.
+2026-06-04 13:26:16 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:26:16 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:26:16 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:26:46 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:26:49 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:26:49 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:26:49 [main] INFO  pages.ProductPage - Extracted Product Price: ?439.00
+2026-06-04 13:26:49 [main] INFO  pages.ProductPage - Extracted Product Rating: 3.3 out of 5
+2026-06-04 13:26:49 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (7)
+2026-06-04 13:26:49 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:26:49 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/SANTUSHTI-FASHION-T800-Ultra-Wireless/dp/B0GXCKY88C/ref=sr_1_3?crid=3QFXDAASBS4Z4&dib=eyJ2IjoiMSJ9.uSrQgSBTnW42nW4Gdm7f11cA_LxalbDjTmM7Erp8SSHId-yJAzKWvY9gTvgpYB-QxDp71XUi0QRsPyfOP23yfefdjTpDWpELfxzHV3GQzdsG12A7wBda2TwPbjx2lgfvjU2lOj6SkKbuddc58lowwnBLTZ-_CmahedBL2Fskrnw771EkjEDOb1mkQMsnuS_mO2965ZPKjtmDFItUFcsvVDzbR8nSZ9bdygIv_n8Sx0c.azI3GdMYDN3w2Vz6_EQXYC4lyDkv1RqvDEroNNps8VA&dib_tag=se&keywords=Smart+Watch&qid=1780559786&sprefix=%2Caps%2C267&sr=8-3
+2026-06-04 13:26:50 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'Smart Watch' to Output Excel on attempt 1
+2026-06-04 13:26:50 [main] INFO  base.BaseTest - Saved extracted details for keyword 'Smart Watch' to: Output.xlsx
+2026-06-04 13:26:50 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:26:50 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:26:50 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:26:50 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:26:50 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:26:50 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:26:51 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:26:52 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:26:52 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:26:52 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: Smart Watch for Men
+2026-06-04 13:26:52 [main] INFO  base.BaseTest - Executing Test Case ID: 2 for Keyword: 'Smart Watch for Men'
+2026-06-04 13:26:56 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:26:57 [main] INFO  pages.HomePage - Entered keyword: 'Smart Watch for Men' in search box.
+2026-06-04 13:27:00 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:27:00 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:27:00 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:27:30 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:27:34 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:27:35 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:27:35 [main] INFO  pages.ProductPage - Extracted Product Price: ?1,099.00
+2026-06-04 13:27:35 [main] INFO  pages.ProductPage - Extracted Product Rating: 4.1 out of 5
+2026-06-04 13:27:35 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (25,979)
+2026-06-04 13:27:35 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:27:35 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/Smartwatch-Display-Animated-Functional-Multiple/dp/B0FLF44GTQ/ref=sr_1_3?dib=eyJ2IjoiMSJ9.a5YfZaiJf3dOGthXKALM5ItLV5OcdpithA7_7CwzJIuqCosK0uTGEM4Hai7hk92ZfvFuzuP4oaNjmT6qpfmNR_Gg6jb8fVaO3xyBCugLgKPed4NGmwv2I0FHpswcwQnA5Rz3KOEF7f8dthGLLs1leppdkUHcCN0mS_9WUPIRkgKSdT0jkHGgUIZxuAIdN46dHfoe3-kJ7X2YEhb4bjKH_3h9JlBs-5pZerTXW6hKAKw.WPANQM4oaljgj_HNkMuA-QXh_FppgPSfaIqMQbFAMuY&dib_tag=se&keywords=Smart%2BWatch%2Bfor%2BMen&qid=1780559830&sr=8-3&th=1
+2026-06-04 13:27:35 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'Smart Watch for Men' to Output Excel on attempt 1
+2026-06-04 13:27:35 [main] INFO  base.BaseTest - Saved extracted details for keyword 'Smart Watch for Men' to: Output.xlsx
+2026-06-04 13:27:35 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:27:35 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:27:36 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:27:36 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:27:36 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:27:36 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:27:37 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:27:38 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:27:38 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:27:38 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: Smart Watch under 5000
+2026-06-04 13:27:38 [main] INFO  base.BaseTest - Executing Test Case ID: 3 for Keyword: 'Smart Watch under 5000'
+2026-06-04 13:27:41 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:27:41 [main] INFO  pages.HomePage - Entered keyword: 'Smart Watch under 5000' in search box.
+2026-06-04 13:27:49 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:27:49 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:27:49 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:28:20 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:28:23 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:28:23 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:28:23 [main] INFO  pages.ProductPage - Extracted Product Price: ?4,999.00
+2026-06-04 13:28:23 [main] INFO  pages.ProductPage - Extracted Product Rating: 4 out of 5
+2026-06-04 13:28:23 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (814)
+2026-06-04 13:28:23 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:28:23 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/Titan-Resolution-Functional-SingleSync-WatchfacesIP68/dp/B0CLRCTC58/ref=sr_1_3?crid=AFZ50DCI0HZI&dib=eyJ2IjoiMSJ9.kPMKUVtWK_3eUAb2xn3eu2mg8hS-fyBoaw4iPb11_-jMezU4BepBRspYSPZQomyxhVImufOgWJrkxAt0XBuRMMTXGkJkPKOxsODcvXvLFCIjm37w4gnD891JjVLoJ6C7LZIOeLtOI1lOZ42EyR1qX47vtNQnFkhzJzGpeBxUMloUjfB4HMMPNT2RDrfN2rH4QPE9x7IpmYxq7XRj86UiyIEn8P7zzmziN0OEQCVjncY.PFSvVOL6pIadP6M8xkRC7Tl73Ou05AZBl8JOA8XtDb4&dib_tag=se&keywords=Smart%2BWatch%2Bunder%2B5000&qid=1780559875&sprefix=%2Caps%2C313&sr=8-3&th=1
+2026-06-04 13:28:23 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'Smart Watch under 5000' to Output Excel on attempt 1
+2026-06-04 13:28:23 [main] INFO  base.BaseTest - Saved extracted details for keyword 'Smart Watch under 5000' to: Output.xlsx
+2026-06-04 13:28:23 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:28:23 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:28:24 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:28:24 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:28:24 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:28:24 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:28:25 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:28:27 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:28:27 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:28:27 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: Bluetooth Smart Watch
+2026-06-04 13:28:27 [main] INFO  base.BaseTest - Executing Test Case ID: 4 for Keyword: 'Bluetooth Smart Watch'
+2026-06-04 13:28:31 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:28:32 [main] INFO  pages.HomePage - Entered keyword: 'Bluetooth Smart Watch' in search box.
+2026-06-04 13:28:36 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:28:36 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:28:36 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:29:06 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:29:09 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:29:09 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:29:10 [main] INFO  pages.ProductPage - Extracted Product Price: ?399.00
+2026-06-04 13:29:10 [main] INFO  pages.ProductPage - Extracted Product Rating: 3.6 out of 5
+2026-06-04 13:29:10 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (539)
+2026-06-04 13:29:10 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:29:10 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/D116-Fitness-Smart-Watch-Women/dp/B0D45BT2S2/ref=sr_1_3?dib=eyJ2IjoiMSJ9.am-0Ouz7Hwq_aZtpI9-A95-lzKC42kY22a_CIVN_rieTfacP-l8NpVydMKFurSAjwAUNr29PPe68s_8RSgqD8IyJF4xjkmL7sYoQcohN5-MEn1JmNnQFEzs-oYbhG8rjPQT5Qa2WEmKu4uADlhhLsFxN6CP6sZew2x2ANiQOwwZcXCbBXQ4PSHqtukQH1N0b5E0KdQVPl9UrtTZE8vK0EtuvUf7bb02MNSN36yBwFX4.cNa8swHQhRzNibOv4szajapcUmvMyBHM7bBPfFIJbNo&dib_tag=se&keywords=Bluetooth%2BSmart%2BWatch&qid=1780559925&sr=8-3&th=1
+2026-06-04 13:29:10 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'Bluetooth Smart Watch' to Output Excel on attempt 1
+2026-06-04 13:29:10 [main] INFO  base.BaseTest - Saved extracted details for keyword 'Bluetooth Smart Watch' to: Output.xlsx
+2026-06-04 13:29:10 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:29:10 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:29:11 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:29:11 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:29:11 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:29:11 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:29:12 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:29:19 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:29:19 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:29:19 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: AMOLED Smart Watch
+2026-06-04 13:29:19 [main] INFO  base.BaseTest - Executing Test Case ID: 5 for Keyword: 'AMOLED Smart Watch'
+2026-06-04 13:29:25 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:29:26 [main] INFO  pages.HomePage - Entered keyword: 'AMOLED Smart Watch' in search box.
+2026-06-04 13:29:29 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:29:29 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:29:29 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:30:00 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:30:03 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:30:03 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:30:03 [main] INFO  pages.ProductPage - Extracted Product Price: ?1,699.00
+2026-06-04 13:30:03 [main] INFO  pages.ProductPage - Extracted Product Rating: 3.9 out of 5
+2026-06-04 13:30:04 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (12)
+2026-06-04 13:30:04 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:30:04 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/Noise-ColorFit-Icon-Smartwatch-Starlight/dp/B0F4RH8CHC/ref=sr_1_3?dib=eyJ2IjoiMSJ9.rlsXymB509SKGX1LkpHxvzogUSxXfc1s3G_FM__weUHrzXQbV-5JVs4DK60u2ODT4h0qcyV-BwFR9IoiAcxAYMqvu9vS8vpox9kfllrKlkfsvGHgnvXLD0djAWrdhiUlPLuErgpP_8yf8MNdEfP3PrUPhBzVLNNqwTVyzPMnQWuhUqzc4WMBG2aERO8BaJAA1v5nH2UfnPFnAxHle8e_ge7NJ0RNli5hEx4HOn4RO9E.ru1Rc8vmXaJhUD6RRP7TtgDTgoxkqZsJHTy1-5JIbn4&dib_tag=se&keywords=AMOLED%2BSmart%2BWatch&qid=1780559979&sr=8-3&th=1
+2026-06-04 13:30:04 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'AMOLED Smart Watch' to Output Excel on attempt 1
+2026-06-04 13:30:04 [main] INFO  base.BaseTest - Saved extracted details for keyword 'AMOLED Smart Watch' to: Output.xlsx
+2026-06-04 13:30:04 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:30:04 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:30:04 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:30:04 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:30:04 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:30:04 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:30:06 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:30:07 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:30:07 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:30:07 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: Fitness Smart Watch
+2026-06-04 13:30:07 [main] INFO  base.BaseTest - Executing Test Case ID: 6 for Keyword: 'Fitness Smart Watch'
+2026-06-04 13:30:11 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:30:11 [main] INFO  pages.HomePage - Entered keyword: 'Fitness Smart Watch' in search box.
+2026-06-04 13:30:15 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:30:15 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:30:15 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:30:45 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:30:48 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:30:49 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:30:49 [main] INFO  pages.ProductPage - Extracted Product Price: ?1,299.00
+2026-06-04 13:30:49 [main] INFO  pages.ProductPage - Extracted Product Rating: 4 out of 5
+2026-06-04 13:30:49 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (4,001)
+2026-06-04 13:30:49 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:30:49 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/Fastrack-Limitless-SingleSync-Smartwatch-Assistant/dp/B0D9629NJQ/ref=sr_1_3?dib=eyJ2IjoiMSJ9.tCr9eewJUuTwKLohdgMJP1g_z1DJta6ba5CgtEPMscXfNiCLEkiinOL0R6FjK6bQfIPd82vyi2g5ehMcCSQh-bg2rC-wQstFUAFjY3EdUGzJNlJBQQB1o-AgmIXyHklmmWAT_fOk1167qJI-cgHrHkPTPUXPcxNxDEUKf_FEYylSLlbajGeru1YjqpFRouxMCvjGFkc_yAoJCKsVPOVssEZfkus5vEEdmrhiFJkjWVk.IWItUQEA_36hVcmQFnI9XR35RSmQ412NYwqSw2bXNog&dib_tag=se&keywords=Fitness%2BSmart%2BWatch&qid=1780560025&sr=8-3&th=1
+2026-06-04 13:30:49 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'Fitness Smart Watch' to Output Excel on attempt 1
+2026-06-04 13:30:49 [main] INFO  base.BaseTest - Saved extracted details for keyword 'Fitness Smart Watch' to: Output.xlsx
+2026-06-04 13:30:49 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:30:49 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:30:50 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:30:50 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:30:50 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:30:50 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:30:51 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:30:52 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:30:52 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:30:52 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: Smart Watch with Calling
+2026-06-04 13:30:52 [main] INFO  base.BaseTest - Executing Test Case ID: 7 for Keyword: 'Smart Watch with Calling'
+2026-06-04 13:30:57 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:30:58 [main] INFO  pages.HomePage - Entered keyword: 'Smart Watch with Calling' in search box.
+2026-06-04 13:31:03 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:31:03 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:31:03 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:31:34 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:31:37 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:31:38 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:31:38 [main] INFO  pages.ProductPage - Extracted Product Price: ?1,299.00
+2026-06-04 13:31:39 [main] INFO  pages.ProductPage - Extracted Product Rating: 4 out of 5
+2026-06-04 13:31:39 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (4,001)
+2026-06-04 13:31:39 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:31:39 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/Fastrack-Limitless-SingleSync-Smartwatch-Assistant/dp/B0D9629NJQ/ref=sr_1_3?dib=eyJ2IjoiMSJ9.Tq7dfDqxEvXJ8ahNsR5Hj5-lzKC42kY22a_CIVN_ridiMLwzxY5yLGHlTSw64G2VCKRUxtDwQU8Tl6a41-dCL77fbOmHh3VBorlUohqc-vrUlADTkK1175MIzYiaYtIVHkQsBolmhdQDGPMr01JhP4moNfvg7IThQIqnjHHImR2CqCbaIxP-T3w_rTBMSlMKaziJc2Y93ZOB4cvX2ho4OTLPvxGSB-y7wIV_yD8YrhE.kk-xIp7a5vinmWIiTM5vbtfW-x4iSqSHfg_Dlq96CA0&dib_tag=se&keywords=Smart%2BWatch%2Bwith%2BCalling&qid=1780560071&sr=8-3&th=1
+2026-06-04 13:31:39 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'Smart Watch with Calling' to Output Excel on attempt 1
+2026-06-04 13:31:39 [main] INFO  base.BaseTest - Saved extracted details for keyword 'Smart Watch with Calling' to: Output.xlsx
+2026-06-04 13:31:39 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:31:39 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:31:40 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:31:40 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:31:40 [main] INFO  base.BaseTest - ------ Starting Test Setup: Initializing Browser ------
+2026-06-04 13:31:40 [main] INFO  base.DriverFactory - Initializing WebDriver. Browser: chrome, Headless: false
+2026-06-04 13:31:41 [main] INFO  base.DriverFactory - WebDriver initialized successfully for thread: 1
+2026-06-04 13:31:42 [main] INFO  base.BaseTest - Navigated to URL: https://www.amazon.in
+2026-06-04 13:31:42 [main] INFO  base.BaseTest - ------ Browser Setup Completed ------
+2026-06-04 13:31:42 [main] INFO  reports.ExtentReportManager - Started test: testExtractProductDetails - Keyword: Waterproof Smart Watch
+2026-06-04 13:31:42 [main] INFO  base.BaseTest - Executing Test Case ID: 8 for Keyword: 'Waterproof Smart Watch'
+2026-06-04 13:31:46 [main] INFO  pages.HomePage - Amazon Home Page verified loaded.
+2026-06-04 13:31:47 [main] INFO  pages.HomePage - Entered keyword: 'Waterproof Smart Watch' in search box.
+2026-06-04 13:31:50 [main] INFO  pages.HomePage - Search button clicked.
+2026-06-04 13:31:51 [main] INFO  pages.SearchResultsPage - Search results page is verified loaded. Found 22 results on the page.
+2026-06-04 13:31:51 [main] INFO  pages.SearchResultsPage - Filtering sponsored products to select the first organic result...
+2026-06-04 13:32:21 [main] INFO  pages.SearchResultsPage - Clicking on organic product: ''
+2026-06-04 13:32:25 [main] INFO  pages.SearchResultsPage - Successfully switched to the product detail tab.
+2026-06-04 13:32:26 [main] INFO  pages.ProductPage - Product Detail Page verified loaded.
+2026-06-04 13:32:26 [main] INFO  pages.ProductPage - Extracted Product Price: ?1,199.00
+2026-06-04 13:32:26 [main] INFO  pages.ProductPage - Extracted Product Rating: 4 out of 5
+2026-06-04 13:32:26 [main] INFO  pages.ProductPage - Extracted Product Reviews Count: (41,217)
+2026-06-04 13:32:26 [main] INFO  pages.ProductPage - Extracted Product Availability: In stock
+2026-06-04 13:32:26 [main] INFO  pages.ProductPage - Extracted Product URL: https://www.amazon.in/Fire%E2%80%91Boltt-Bluetooth-Assistant-Rotating-Waterproof/dp/B0D2K6JJNX/ref=sr_1_3?dib=eyJ2IjoiMSJ9.KyNKK200R2pASRaV7Pto7lCtEutjOmkMpH301Gh3KwYfhjL-E8-dnlWcwjScV3vl9RLAhN9T2r7ls8jUkiJ_kSYjRcxX3XQiz6LJSzvyGOgOCH6Upv0eSF4vjAOh1hOw8JFZww27Y6p6YL8stawD22wBjUTYqxv-NdcUyf00UYNOgBwA4VzY1NpzSVidP1L-boDml-U2z-lwOL_hLrj_aUZlFS_B7VaeKCTAGAYohyc.xiokMiBghHjyDfOL5PJUdFjmz2npZ9GwUK1WOn3O64M&dib_tag=se&keywords=Waterproof%2BSmart%2BWatch&qid=1780560120&sr=8-3&th=1
+2026-06-04 13:32:26 [main] INFO  utilities.ExcelWriter - Successfully appended data row for keyword 'Waterproof Smart Watch' to Output Excel on attempt 1
+2026-06-04 13:32:26 [main] INFO  base.BaseTest - Saved extracted details for keyword 'Waterproof Smart Watch' to: Output.xlsx
+2026-06-04 13:32:26 [main] INFO  reports.ExtentReportManager - Test passed: testExtractProductDetails
+2026-06-04 13:32:26 [main] INFO  base.BaseTest - ------ Starting Test Teardown: Quitting Browser ------
+2026-06-04 13:32:27 [main] INFO  base.DriverFactory - WebDriver quit successfully for thread: 1
+2026-06-04 13:32:27 [main] INFO  base.BaseTest - ------ Browser Teardown Completed ------
+2026-06-04 13:32:27 [main] INFO  reports.ExtentReportManager - Extent Reports flushed and generated successfully.

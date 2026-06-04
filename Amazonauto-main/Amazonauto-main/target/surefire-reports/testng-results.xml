@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-04T13:26:05 IST" name="Amazon Smart Watch Automation Suite" finished-at="2026-06-04T13:32:27 IST" duration-ms="381976">
+    <groups>
+    </groups>
+    <test started-at="2026-06-04T13:26:05 IST" name="Amazon Data Extraction Test" finished-at="2026-06-04T13:32:27 IST" duration-ms="381976">
+      <class name="tests.AmazonSmartWatchSearchTest">
+        <test-method is-config="true" signature="setupSuite()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:26:04 IST" name="setupSuite" finished-at="2026-06-04T13:26:05 IST" duration-ms="691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:26:05 IST" name="setUp" finished-at="2026-06-04T13:26:09 IST" duration-ms="3719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:26:09 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:26:50 IST" duration-ms="40800" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Smart Watch]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:26:50 IST" name="tearDown" finished-at="2026-06-04T13:26:50 IST" duration-ms="588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:26:50 IST" name="setUp" finished-at="2026-06-04T13:26:52 IST" duration-ms="2189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:26:52 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:27:35 IST" duration-ms="42623" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Smart Watch for Men]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:27:35 IST" name="tearDown" finished-at="2026-06-04T13:27:36 IST" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:27:36 IST" name="setUp" finished-at="2026-06-04T13:27:38 IST" duration-ms="2104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:27:38 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:28:23 IST" duration-ms="45547" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Smart Watch under 5000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:28:23 IST" name="tearDown" finished-at="2026-06-04T13:28:24 IST" duration-ms="458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:28:24 IST" name="setUp" finished-at="2026-06-04T13:28:27 IST" duration-ms="3298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:28:27 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:29:10 IST" duration-ms="42986" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Bluetooth Smart Watch]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:29:10 IST" name="tearDown" finished-at="2026-06-04T13:29:11 IST" duration-ms="700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:29:11 IST" name="setUp" finished-at="2026-06-04T13:29:19 IST" duration-ms="8106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:29:19 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:30:04 IST" duration-ms="44954" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[AMOLED Smart Watch]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:30:04 IST" name="tearDown" finished-at="2026-06-04T13:30:04 IST" duration-ms="460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:30:04 IST" name="setUp" finished-at="2026-06-04T13:30:07 IST" duration-ms="3143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:30:07 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:30:49 IST" duration-ms="41848" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Fitness Smart Watch]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:30:49 IST" name="tearDown" finished-at="2026-06-04T13:30:50 IST" duration-ms="460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:30:50 IST" name="setUp" finished-at="2026-06-04T13:30:52 IST" duration-ms="2159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:30:52 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:31:39 IST" duration-ms="47002" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[7]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Smart Watch with Calling]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:31:39 IST" name="tearDown" finished-at="2026-06-04T13:31:40 IST" duration-ms="689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:31:40 IST" name="setUp" finished-at="2026-06-04T13:31:42 IST" duration-ms="2158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractProductDetails(java.lang.String,java.lang.String)[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:31:42 IST" name="testExtractProductDetails" description="Search smart watch keyword, verify search results, open first product, extract info and save to Excel" data-provider="searchKeywordsProvider" finished-at="2026-06-04T13:32:26 IST" duration-ms="44510" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[8]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Waterproof Smart Watch]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AmazonSmartWatchSearchTest@3de8f619]" started-at="2026-06-04T13:32:26 IST" name="tearDown" finished-at="2026-06-04T13:32:27 IST" duration-ms="553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AmazonSmartWatchSearchTest -->
+    </test> <!-- Amazon Data Extraction Test -->
+  </suite> <!-- Amazon Smart Watch Automation Suite -->
+</testng-results>

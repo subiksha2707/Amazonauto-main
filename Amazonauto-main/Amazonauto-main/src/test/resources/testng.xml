@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Amazon Smart Watch Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="reports.ExtentReportManager" />
+    </listeners>
+    <test name="Amazon Data Extraction Test">
+        <classes>
+            <class name="tests.AmazonSmartWatchSearchTest" />
+        </classes>
+    </test>
+</suite>
